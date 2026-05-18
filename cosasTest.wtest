@@ -1,9 +1,22 @@
+import cosas2.*
 import cosas.*
 
-describe "group of test for cosas" {
+describe "Pruebas De Cosas " {
 
-  test "first test" {
-    assert.that(true)
+  test "paquete de ladrillos" {
+    paqueteDeLadrillos.cambiarCantidad(15)
+
+    assert.equals(30, paqueteDeLadrillos.peso())
+    assert.equals(2, paqueteDeLadrillos.nivelDePeligrosidad())
   }
+
+  test "bateria antiaerea"{
+    bateriaAntiaerea.cargadoConMisiles(false)
+    
+    assert.notThat(bateriaAntiaerea.cargadoConMisiles())
+    assert.equals(200, bateriaAntiaerea.peso())
+    assert.equals(0, bateriaAntiaerea.nivelDePeligrosidad())
+  }
+
 
 }
